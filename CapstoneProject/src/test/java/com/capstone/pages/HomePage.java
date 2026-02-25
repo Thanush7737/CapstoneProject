@@ -20,10 +20,12 @@ public class HomePage {
     By communityMenu = By.xpath("//span[normalize-space()='Community']");
 
 
-    public void mouseHoverOnExtend() {
+    public void mouseHoverOnExtend() throws InterruptedException {
         Actions act = new Actions(driver);
         WebElement element = driver.findElement(extendMenu);
         act.moveToElement(element).perform();
+        element.click();
+        Thread.sleep(3000);
     }
 
     public void clickGetWordPress() {

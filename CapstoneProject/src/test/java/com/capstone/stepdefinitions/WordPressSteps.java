@@ -19,7 +19,7 @@ public class WordPressSteps extends BaseClass {
     }
 
     @When("User mouse hover on Extend and clicks Get WordPress")
-    public void hoverAndClick() {
+    public void hoverAndClick() throws InterruptedException {
         home.mouseHoverOnExtend();
         home.clickGetWordPress();
     }
